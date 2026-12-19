@@ -15,7 +15,7 @@ A pergunta do projeto é simples: **para onde está indo o dinheiro da loja, e o
 - Python (pandas e matplotlib)
 - SQL / PostgreSQL (modelagem e consultas)
 - Power BI (dashboard, em construção)
-- AWS (arquitetura de nuvem do projeto, em estudo)
+- Nuvem para dados (em estudo)
 - Git e GitHub
 
 ## Estrutura
