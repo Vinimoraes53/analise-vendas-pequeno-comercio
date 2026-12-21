@@ -9,6 +9,7 @@ A pergunta do projeto é simples: **para onde está indo o dinheiro da loja, e o
 - Gera e limpa uma base de vendas para estudo
 - Calcula faturamento, ticket médio, produtos mais vendidos, vendas por mês e por categoria
 - Aponta produtos parados em estoque e clientes que mais compram
+- Segmenta os clientes por RFM (recência, frequência e valor): campeões, fiéis, novos promissores, em risco e quem comprou uma vez
 - Gera relatório e gráficos para decisão
 
 ## Tecnologias
@@ -29,6 +30,8 @@ A pergunta do projeto é simples: **para onde está indo o dinheiro da loja, e o
 pip install -r requirements.txt
 python src/gerar_dados.py
 python src/analise.py
+python src/segmentacao_clientes.py
+python -m unittest discover -s tests
 ```
 
 Projeto em construção, um avanço de cada vez. 🙏
