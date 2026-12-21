@@ -1,0 +1,179 @@
+cliente,frequencia,valor,recencia_dias,segmento
+Cliente 160,9,1048.9,13,Campeões
+Cliente 157,7,889.0,1,Campeões
+Cliente 155,6,859.2,3,Campeões
+Cliente 096,6,839.2,40,Campeões
+Cliente 060,7,838.8,2,Campeões
+Cliente 177,7,838.8,18,Campeões
+Cliente 062,5,829.1000000000001,35,Campeões
+Cliente 116,7,819.1,35,Campeões
+Cliente 122,6,799.0,40,Campeões
+Cliente 162,6,789.2,6,Campeões
+Cliente 091,5,789.1,14,Campeões
+Cliente 110,5,749.2000000000002,18,Campeões
+Cliente 078,7,749.2,25,Campeões
+Cliente 005,6,729.1,17,Campeões
+Cliente 112,6,718.9,9,Campeões
+Cliente 051,5,699.2,1,Campeões
+Cliente 128,6,679.2,31,Campeões
+Cliente 117,8,669.1,9,Campeões
+Cliente 119,3,659.3000000000001,2,Campeões
+Cliente 043,5,649.4000000000001,16,Campeões
+Cliente 086,5,609.3000000000001,17,Campeões
+Cliente 101,4,609.3,7,Campeões
+Cliente 006,4,599.4000000000001,21,Campeões
+Cliente 047,5,599.3000000000001,9,Campeões
+Cliente 129,5,599.2,2,Campeões
+Cliente 025,4,569.3000000000001,5,Campeões
+Cliente 126,5,559.3000000000001,37,Campeões
+Cliente 159,3,549.4000000000001,84,Fiéis
+Cliente 074,6,549.3000000000001,30,Campeões
+Cliente 056,5,539.5,45,Campeões
+Cliente 142,3,539.5,38,Campeões
+Cliente 066,6,539.3,8,Campeões
+Cliente 143,4,529.5,2,Campeões
+Cliente 172,3,509.50000000000006,26,Campeões
+Cliente 100,6,509.2,22,Campeões
+Cliente 080,5,499.5,14,Campeões
+Cliente 024,5,499.4,11,Campeões
+Cliente 106,6,499.3,12,Campeões
+Cliente 087,5,489.4,34,Campeões
+Cliente 041,5,489.2,12,Campeões
+Cliente 135,4,479.5,16,Campeões
+Cliente 009,4,479.5,20,Campeões
+Cliente 022,6,479.40000000000003,34,Campeões
+Cliente 152,4,479.2,68,Fiéis
+Cliente 090,5,479.2,12,Campeões
+Cliente 127,4,469.5,43,Campeões
+Cliente 113,5,469.5,32,Campeões
+Cliente 178,5,469.40000000000003,8,Campeões
+Cliente 170,5,469.4,81,Fiéis
+Cliente 076,4,459.5,42,Campeões
+Cliente 139,5,459.3,77,Fiéis
+Cliente 137,3,449.5,84,Fiéis
+Cliente 174,5,439.4,10,Campeões
+Cliente 045,2,429.6,12,Novos promissores
+Cliente 089,3,429.5,43,Campeões
+Cliente 069,4,429.5,98,Em risco
+Cliente 004,3,429.4,70,Fiéis
+Cliente 180,3,419.6,49,Fiéis
+Cliente 118,4,419.6,73,Fiéis
+Cliente 105,3,419.6,22,Campeões
+Cliente 081,3,409.6,29,Campeões
+Cliente 014,5,409.5,3,Campeões
+Cliente 175,6,409.3,31,Campeões
+Cliente 044,3,399.6,41,Campeões
+Cliente 095,3,399.6,50,Fiéis
+Cliente 173,2,399.6,29,Novos promissores
+Cliente 092,4,399.5,26,Campeões
+Cliente 067,3,389.6,2,Campeões
+Cliente 010,3,379.6,111,Em risco
+Cliente 102,4,379.40000000000003,26,Campeões
+Cliente 052,5,379.40000000000003,62,Fiéis
+Cliente 072,4,369.5,2,Campeões
+Cliente 149,3,369.4,15,Campeões
+Cliente 039,1,359.70000000000005,152,Compraram uma vez
+Cliente 115,2,359.70000000000005,47,Compraram uma vez
+Cliente 111,1,359.70000000000005,121,Compraram uma vez
+Cliente 042,4,359.6,7,Campeões
+Cliente 032,4,359.6,66,Fiéis
+Cliente 166,3,359.6,2,Campeões
+Cliente 171,2,349.70000000000005,23,Novos promissores
+Cliente 018,4,349.6,17,Campeões
+Cliente 099,3,339.70000000000005,111,Em risco
+Cliente 176,4,339.6,85,Fiéis
+Cliente 019,4,339.6,38,Campeões
+Cliente 144,3,339.4,89,Fiéis
+Cliente 125,6,339.29999999999995,52,Fiéis
+Cliente 163,2,329.70000000000005,9,Novos promissores
+Cliente 015,4,329.6,41,Campeões
+Cliente 038,3,329.6,13,Campeões
+Cliente 008,3,329.5,105,Em risco
+Cliente 130,5,329.5,42,Fiéis
+Cliente 124,2,319.7,31,Novos promissores
+Cliente 075,4,319.4,49,Fiéis
+Cliente 027,3,309.70000000000005,31,Fiéis
+Cliente 050,4,309.5,27,Fiéis
+Cliente 132,3,309.5,18,Fiéis
+Cliente 161,3,299.70000000000005,28,Fiéis
+Cliente 103,3,299.70000000000005,15,Fiéis
+Cliente 097,4,299.6,63,Fiéis
+Cliente 033,3,299.6,80,Fiéis
+Cliente 070,2,299.6,83,Compraram uma vez
+Cliente 167,3,299.6,74,Fiéis
+Cliente 094,3,299.5,21,Fiéis
+Cliente 151,3,289.70000000000005,13,Fiéis
+Cliente 088,4,289.6,32,Fiéis
+Cliente 065,3,279.6,49,Fiéis
+Cliente 016,3,279.6,24,Fiéis
+Cliente 049,3,269.70000000000005,54,Fiéis
+Cliente 104,3,269.7,22,Fiéis
+Cliente 158,4,269.6,18,Fiéis
+Cliente 035,3,269.6,28,Fiéis
+Cliente 012,2,269.6,24,Novos promissores
+Cliente 029,2,259.70000000000005,71,Compraram uma vez
+Cliente 141,2,259.70000000000005,19,Novos promissores
+Cliente 120,3,259.70000000000005,28,Fiéis
+Cliente 083,3,259.70000000000005,13,Fiéis
+Cliente 084,3,259.6,54,Fiéis
+Cliente 054,3,249.70000000000002,47,Fiéis
+Cliente 134,3,249.7,1,Fiéis
+Cliente 028,3,249.60000000000002,43,Fiéis
+Cliente 053,1,239.8,130,Compraram uma vez
+Cliente 136,1,239.8,156,Compraram uma vez
+Cliente 057,2,239.6,40,Novos promissores
+Cliente 017,2,229.8,4,Novos promissores
+Cliente 148,3,229.70000000000002,32,Fiéis
+Cliente 023,3,229.70000000000002,22,Fiéis
+Cliente 071,2,219.8,29,Novos promissores
+Cliente 153,2,219.8,2,Novos promissores
+Cliente 011,3,219.70000000000002,44,Fiéis
+Cliente 046,4,219.6,1,Fiéis
+Cliente 145,2,219.6,114,Em risco
+Cliente 021,4,209.6,94,Em risco
+Cliente 169,1,199.8,14,Novos promissores
+Cliente 150,3,199.70000000000002,35,Fiéis
+Cliente 179,3,199.7,79,Fiéis
+Cliente 040,3,199.6,5,Fiéis
+Cliente 108,2,199.6,95,Em risco
+Cliente 064,2,189.8,28,Novos promissores
+Cliente 133,2,189.8,19,Novos promissores
+Cliente 079,2,189.8,12,Novos promissores
+Cliente 055,2,189.8,56,Compraram uma vez
+Cliente 093,2,189.7,94,Em risco
+Cliente 114,2,189.7,70,Compraram uma vez
+Cliente 036,2,179.8,54,Compraram uma vez
+Cliente 154,3,179.7,18,Fiéis
+Cliente 085,2,169.8,50,Compraram uma vez
+Cliente 077,3,169.6,25,Fiéis
+Cliente 131,3,159.7,22,Fiéis
+Cliente 059,3,149.70000000000002,13,Fiéis
+Cliente 020,2,149.7,5,Novos promissores
+Cliente 034,2,139.8,56,Compraram uma vez
+Cliente 165,2,139.8,42,Novos promissores
+Cliente 001,2,139.7,39,Novos promissores
+Cliente 030,1,129.9,12,Novos promissores
+Cliente 098,1,129.9,160,Compraram uma vez
+Cliente 061,2,129.8,56,Compraram uma vez
+Cliente 147,2,129.8,142,Em risco
+Cliente 107,2,129.8,108,Em risco
+Cliente 058,2,129.8,62,Compraram uma vez
+Cliente 002,1,119.9,160,Compraram uma vez
+Cliente 037,1,119.9,132,Compraram uma vez
+Cliente 003,1,119.8,48,Compraram uma vez
+Cliente 073,2,119.8,100,Em risco
+Cliente 123,2,119.8,35,Novos promissores
+Cliente 146,1,119.7,95,Compraram uma vez
+Cliente 063,2,109.8,68,Compraram uma vez
+Cliente 140,1,99.9,152,Compraram uma vez
+Cliente 168,1,99.9,167,Compraram uma vez
+Cliente 048,1,89.9,155,Compraram uma vez
+Cliente 013,2,89.8,45,Novos promissores
+Cliente 082,1,79.8,7,Novos promissores
+Cliente 031,1,69.9,27,Novos promissores
+Cliente 156,1,69.9,136,Compraram uma vez
+Cliente 007,1,59.9,14,Novos promissores
+Cliente 068,1,59.9,10,Novos promissores
+Cliente 138,1,39.9,169,Compraram uma vez
+Cliente 109,1,39.9,127,Compraram uma vez
+Cliente 026,1,39.9,100,Compraram uma vez
